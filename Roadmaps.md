@@ -1,9 +1,11 @@
-# 1.0.0 - Getting Started
+# 1.0.0
+- 最初の安定版リリース
+- インストールガイド・ユーザーマニュアルを整備
 
-- first stable release
-- release note, feature documents, installation guide
+## 0.2.0
+- 中間点を用いたエフェクト・トランジション
 
 ## 0.1.0
-
-- first pre-release
-- video editing like cut and scene transitions, save and load, write to file
+- 最初のプレリリース
+- カット編集・シーンチェンジ等の簡単な動画編集
+- セーブ・ロード・ファイルへの書き出し
